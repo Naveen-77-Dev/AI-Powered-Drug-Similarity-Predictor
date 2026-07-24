@@ -1,0 +1,21 @@
+DrugName,SMILES,Composition,Usage,SideEffects,Alternatives
+Aspirin,CC(=O)OC1=CC=CC=C1C(=O)O,Acetylsalicylic acid,Pain relief and anti-inflammatory,Stomach irritation; bleeding,Ibuprofen; Acetaminophen
+Ibuprofen,CC(C)CC1=CC=C(C=C1)C(C)C(=O)O,Ibuprofen,Non-steroidal anti-inflammatory drug (NSAID),Stomach upset; dizziness,Aspirin; Naproxen; Acetaminophen
+Acetaminophen,CC(=O)NC1=CC=C(C=C1)O,Paracetamol,Pain relief and fever reduction,Liver damage in overdose,Aspirin; Ibuprofen
+Caffeine,CN1C=NC2=C1C(=O)N(C(=O)N2C)C,Caffeine,Central nervous system stimulant,Jitters; insomnia; dependency,Theobromine; L-theanine
+Morphine,CN1CCC23C4C1CC5=C2C(=C(C=C5)O)OC3C(C=C4)O,Morphine sulfate,Severe pain management,Respiratory depression; addiction,Oxycodone; Fentanyl; Tramadol
+Codeine,COC1=C(C=C2C3=C1OC4C(C3CCN4C)CC=C2)O,Codeine phosphate,Mild to moderate pain; cough suppressant,Drowsiness; constipation; dependency,Tramadol; Hydrocodone; Acetaminophen
+Warfarin,CC(=O)CC(C1=CC=CC=C1)C2=C(C3=CC=CC=C3OC2=O)O,Warfarin sodium,Anticoagulant (blood thinner),Bleeding; bruising,Heparin; Dabigatran; Rivaroxaban
+Heparin,CC(=O)N[C@@H]1[C@@H](C(O[C@H]2[C@@H]1O)OC[C@@H]([C@@H]2O)OS(=O)(=O)O)OS(=O)(=O)O,Heparin sodium,Anticoagulant for blood clots,Bleeding; thrombocytopenia,Warfarin; Enoxaparin; Fondaparinux
+Metformin,CN(C)C(=N)NC(=N)N,Metformin hydrochloride,Type 2 diabetes management,Gastrointestinal upset; lactic acidosis,Insulin; Glipizide; Pioglitazone
+Insulin,CCC[C@H](C)[C@H](C(=O)N[C@@H](CCC(=O)N)C(=O)N[C@@H](CC(C)C)C(=O)O)NC(=O)[C@H](CC1=CC=C(C=C1)O)NC(=O)[C@H](CO)NC(=O)[C@H](Cc2=cc=cc=c2)NC(=O)[C@H](CC(=O)N)NC(=O)[C@H](CCC(=O)O)NC(=O)[C@H](CCCNC(=N)N)NC(=O)[C@H](Cc3=cnc[nH]3)NC(=O)[C@H](CC(=O)O)NC(=O)[C@H](CCC(=O)N)NC(=O)[C@H](Cc4=cc=cc=c4)NC(=O)[C@H](CCCNC(=N)N)NC(=O)[C@H](CC(=O)N)NC(=O)[C@H](C(C)O)NC(=O)[C@H](CCCNC(=N)N)NC(=O)[C@H](CC5=CC=C(C=C5)O)NC(=O)[C@H](CCCNC(=N)N)NC(=O)[C@H]6CCCN6C(=O)[C@H](CC(C)C)NC(=O)[C@H](CCC(=O)O)N,Human insulin,Blood glucose control in diabetes,Hypoglycemia; weight gain,Metformin; GLP-1 agonists; SGLT-2 inhibitors
+Amoxicillin,CC1([C@@H](N2[C@H](S1)[C@@H](C2=O)NC(=O)[C@@H](C3=CC=C(C=C3)O)N)C(=O)O)C,Amoxicillin trihydrate,Bacterial infections treatment,Allergic reactions; diarrhea,Penicillin; Cephalexin; Azithromycin
+Penicillin,CC1([C@@H](N2[C@H](S1)[C@@H](C2=O)NC(=O)CC3=CC=CC=C3)C(=O)O)C,Penicillin G,Bacterial infections treatment,Allergic reactions; anaphylaxis,Amoxicillin; Cephalexin; Erythromycin
+Omeprazole,COC1=C(C=C2C(=C1)[C@H](C(=N2)S(=O)C3=NC4=C(N3)C=C(C=C4)OC)C)OC,Omeprazole,Proton pump inhibitor for acid reflux,Headache; abdominal pain; B12 deficiency,Lansoprazole; Esomeprazole; Ranitidine
+Simvastatin,CCC(C)(C)C(=O)O[C@H]1CC[C@@H]2[C@@]1(CC[C@H]3[C@H]2CC=C4[C@@]3(CC[C@@H](C4)O)C)C,Simvastatin,Cholesterol-lowering medication,Muscle pain; liver problems,Atorvastatin; Rosuvastatin; Pravastatin
+Atorvastatin,CC(C)C1=C(C(=C(N1CC[C@H](C[C@H](CC(=O)O)O)O)C2=CC=C(C=C2)F)C3=CC=CC=C3)C(=O)NC4=CC=CC=C4,Atorvastatin calcium,HMG-CoA reductase inhibitor,Muscle weakness; liver damage,Simvastatin; Rosuvastatin; Lovastatin
+Lisinopril,CCCCN1CCCC1C(=O)N[C@@H](CCc2ccccc2)C(=O)N3CCCC3C(=O)O,Lisinopril,ACE inhibitor for hypertension,Dry cough; hyperkalemia,Enalapril; Captopril; ARBs (Losartan)
+Losartan,CCCCC1=NC(=C(N1CC2=CC=C(C=C2)C3=CC=CC=C3C4=NNN=N4)CO)Cl,Losartan potassium,Angiotensin receptor blocker (ARB),Dizziness; hyperkalemia,Lisinopril; Valsartan; Candesartan
+Hydrochlorothiazide,NS(=O)(=O)C1=CC2=C(C=C1Cl)NCNS2(=O)=O,Hydrochlorothiazide,Thiazide diuretic for hypertension,Electrolyte imbalance; dehydration,Furosemide; Chlorthalidone; Spironolactone
+Furosemide,NS(=O)(=O)C1=CC(=C(C=C1)N)C(=O)O,Furosemide,Loop diuretic for edema and hypertension,Dehydration; electrolyte loss,Hydrochlorothiazide; Bumetanide; Torsemide
+Levothyroxine,CC(CC1=CC(=C(C=C1)OC2=CC(=C(C(=C2)I)O)I)I)C(=O)O,Levothyroxine sodium,Thyroid hormone replacement,Heart palpitations; weight loss,Liothyronine; Armour thyroid; Synthroid
